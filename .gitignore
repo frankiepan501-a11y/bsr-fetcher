@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+*.log
+.venv/
+.idea/
+.vscode/
